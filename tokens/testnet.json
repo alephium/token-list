@@ -19,7 +19,8 @@
     },
     {
       "id": "72ff515813051a7d9dde6c63efb8ad4bc623a3577c5ecd6fc4e61ba24e87de00",
-      "name": "BAAL",
+      "name": "UND3R Testnet",
+      "nameOnChain": "BAAL",
       "symbol": "BAAL",
       "decimals": 18,
       "description": "BAAL test token for Alephium Underground on Testnet.",
