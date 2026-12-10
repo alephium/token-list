@@ -1873,6 +1873,15 @@
       "decimals": 18,
       "description": "Karma reward",
       "logoURI": "https://raw.githubusercontent.com/alephium/token-list/master/logos/KARMA.png"
+    },
+    {
+      "id": "21600455a0adeab5771bbfaa2ff44969e68d5ce9cd3542798605d00d0e3b4800",
+      "name": "UND3R",
+      "nameOnChain": "UND3RGR0()D",
+      "symbol": "UND3R",
+      "decimals": 18,
+      "description": "Token of the Alephium Underground community on Mainnet.",
+      "logoURI": "https://raw.githubusercontent.com/alephium/token-list/master/logos/UND3R.png"
     }
   ]
 }
